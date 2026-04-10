@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a6b06261-d6b7-4641-8534-ad8d1e09f595">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from datagangguan]]>
+	</queryString>
+	<field name="Kode_gangguan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Nama_gangguan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Deskripsi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Perbaikan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="802" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="0" width="555" height="802" uuid="0cb2ee04-1a78-4338-81a1-f4da2d88eb7e"/>
+				<imageExpression><![CDATA["C:\\Users\\sedan\\OneDrive\\Documents\\NetBeansProjects\\Helpdesk\\src\\gambar\\laporan.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="92" splitType="Stretch">
+			<line>
+				<reportElement x="0" y="62" width="552" height="1" uuid="ff6e72f8-b054-4e25-b98d-cc349421022a"/>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="276" y="0" width="138" height="20" uuid="7ca28b97-3eea-486c-8d66-c3be60d82165"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="414" y="0" width="138" height="20" uuid="62de6177-6f79-457e-9df9-ac1e022b8748"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="138" y="0" width="138" height="20" uuid="4fd0f654-1fc6-47b9-89c6-71f732e6ce8b"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="138" height="20" uuid="4731835c-9115-4818-8fed-7440dda081fa"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="0" width="138" height="20" uuid="cc03e3a3-ab68-41e8-b792-e237ce1af0ca"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kode gangguan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="138" y="0" width="138" height="20" uuid="cdc037d5-55ed-488f-93b2-1a92c84b5e14"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Gangguan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="276" y="0" width="138" height="20" uuid="e4fc25b1-cb65-44bf-a6b7-50553b9ad6d3"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Deskripsi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="414" y="0" width="138" height="20" uuid="872b3ad3-41cc-40c7-805e-e87311096106"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Perbaikan]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="21" splitType="Stretch">
+			<rectangle>
+				<reportElement x="138" y="0" width="138" height="20" uuid="9dd369bc-e743-4e96-80a8-91ecb30bde0f"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="276" y="0" width="138" height="20" uuid="e4d5a34d-d6e0-44d1-ab8a-8ea077283e7f"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="138" height="20" uuid="8571f0de-256a-43f6-b59d-f94ea9594045"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="414" y="0" width="138" height="20" uuid="45957749-a854-4193-b14e-1520fa8c845a"/>
+			</rectangle>
+			<textField>
+				<reportElement x="0" y="0" width="138" height="20" uuid="b1e480f0-c5c2-40c7-9395-9413cc4975da"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Kode_gangguan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="138" y="0" width="138" height="20" uuid="e4519010-a5dc-4972-96f5-d88768d31763"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nama_gangguan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="276" y="0" width="138" height="20" uuid="f212b3be-665c-4042-8aa3-150afab7e109"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Deskripsi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="414" y="0" width="138" height="20" uuid="7f6b6ef9-c732-4b73-9c35-fbe5c9fa432a"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Perbaikan}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0083c2d3-f807-45d5-9ed0-3eccf45bb7d6">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from datapengguna]]>
+	</queryString>
+	<field name="Nama" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="ID" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band height="802" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="0" width="555" height="802" uuid="810ef261-e727-451b-9d94-ec20f8f7298e"/>
+				<imageExpression><![CDATA["C:\\Users\\sedan\\OneDrive\\Documents\\NetBeansProjects\\Helpdesk\\src\\gambar\\laporan.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="67" splitType="Stretch">
+			<line>
+				<reportElement x="0" y="52" width="554" height="1" uuid="87a422e2-b5e6-4f77-9747-e475dc1da2eb"/>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="277" y="0" width="277" height="20" uuid="e88e785b-8503-4968-9d6e-6483e4d2fca1"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="277" height="20" uuid="80cf2a4a-453a-45eb-bdf3-5ada222341cb"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="0" width="277" height="20" uuid="462db2d8-2e0f-49b7-9317-35ecbffe3171"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama Pengguna]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="277" y="0" width="277" height="20" uuid="05159970-4e86-443e-a658-1b2d040758d9"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="0" y="0" width="277" height="20" uuid="e026fc97-276f-401a-9f63-c6618969308a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="277" y="0" width="277" height="20" uuid="15bef17a-53ed-4b15-b767-b95d71fbd673"/>
+			</rectangle>
+			<textField>
+				<reportElement x="0" y="0" width="277" height="20" uuid="08fcb372-93a4-4372-9806-471311ad7511"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="277" y="0" width="277" height="20" uuid="6966cbf4-9ee9-4650-9787-27e1c704174a"/>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ID}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
